@@ -1,0 +1,5 @@
+// agregar en rutas admin:
+Route::get('/logs', [ActividadLogController::class, 'index'])->name('admin.logs');
+
+// agregar en use al inicio de web.php:
+use App\Http\Controllers\ActividadLogController;
